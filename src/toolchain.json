@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "TSConfig for toolchain files",
+  "extends": "@lqhuang/tsconfig/nodejs.json",
+  "compilerOptions": {
+    /**
+     * JavaScript Support
+     */
+    "allowJs": true,
+    "checkJs": true,
+    /**
+     * Interop Constraints
+     */
+    "isolatedDeclarations": false,
+    /**
+     * Compiler Diagnostics
+     */
+    // "explainFiles": true,
+    // "listFiles": true,
+    /**
+     * Projects
+     */
+    "disableSolutionSearching": true
+  }
+}

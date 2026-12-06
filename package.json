@@ -1,0 +1,12 @@
+{
+  "name": "@lqhuang/tsconfig",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./*.json": "./src/*.json"
+  },
+  "files": [
+    "package.json",
+    "./src/*.json"
+  ]
+}

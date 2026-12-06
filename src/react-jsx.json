@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "TSConfig for React Library with JSX",
+  "extends": "@lqhuang/tsconfig/react-pure.json",
+  "compilerOptions": {
+    /**
+     * Modules
+     */
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    /**
+     * Language and Environment
+     */
+    "jsx": "preserve"
+  }
+}

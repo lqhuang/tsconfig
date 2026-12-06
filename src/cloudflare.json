@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "TSConfig for Node.js projects",
+  "extends": "@lqhuang/tsconfig/base.json",
+  "compilerOptions": {
+    /**
+     * Type Checking
+     */
+    "exactOptionalPropertyTypes": true,
+    /**
+     * Modules
+     */
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    /**
+     * Language and Environment
+     */
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "target": "esnext"
+  }
+}

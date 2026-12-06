@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "TSConfig for Node.js projects",
+  "extends": "@lqhuang/tsconfig/base.json",
+  "compilerOptions": {
+    /**
+     * Modules
+     */
+    "customConditions": ["nodenext-typescript"],
+    /**
+     * Type Checking
+     */
+    // "exactOptionalPropertyTypes": true,
+    /**
+     * Modules
+     */
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "types": ["node"],
+    /**
+     * Language and Environment
+     */
+    // base config could be as modern as possible, sub configs need to override it
+    "lib": ["ESNext", "ESNext.Temporal", "DOM"]
+  }
+}

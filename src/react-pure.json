@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "TSConfig for React Library with no JSX",
+  "extends": "@lqhuang/tsconfig/base.json",
+  "compilerOptions": {
+    /**
+     * Type Checking
+     */
+    "exactOptionalPropertyTypes": true,
+    /**
+     * Language and Environment
+     */
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "target": "es2023"
+  }
+}
